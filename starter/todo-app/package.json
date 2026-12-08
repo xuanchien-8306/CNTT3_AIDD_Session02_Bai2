@@ -1,0 +1,4 @@
+{
+  "name": "todo-app",
+  "scripts": { "test": "node --test" }
+}
